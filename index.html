@@ -255,6 +255,11 @@ summary:hover{background:var(--surface-light)}
 .stack{border-radius:var(--radius-pill)}
 .tick{background:var(--blue-500)}
 .toast{background:var(--navy-900)}
+.live .acts .btn .ico{width:18px;height:18px;flex:none;margin-right:-2px}
+.live .acts .alt{margin:6px 0 0;text-align:center;font-size:15px;color:var(--slate-300)}
+.live .acts .alt a{color:var(--blue-400);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.live .acts .alt a:hover{color:#fff}
+.live .acts .alt a:focus-visible{outline:2px solid var(--blue-400);outline-offset:3px;border-radius:2px}
 </style>
 
 <header class="top"><div class="in">
@@ -519,8 +524,8 @@ function calculator(){
           <div class="chip"><b id="p_l"></b><span id="p_ls"></span></div>
         </div>
         <div class="acts">
-          <button class="btn" id="full">See full ROI<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>
-          <a class="btn onnavy" href="https://www.axya.co/get-a-demo" target="_blank" rel="noopener">Book a demo<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+          <button class="btn" id="full"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.75" y="3.25" width="12.5" height="9.5" rx="1.5"/><path d="M2.25 4.25 8 8.75l5.75-4.5"/></svg>Email me the full ROI report</button>
+          <p class="alt">Rather see it live? <a href="https://www.axya.co/get-a-demo" target="_blank" rel="noopener">Book a demo</a></p>
         </div>
       </aside>
     </div></section>`;
